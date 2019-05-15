@@ -7,5 +7,6 @@ This is a beginning of an FAQ. Please help grow this resource by adding basic, c
 
 
 ### Graphene Django-specific answers and recipes.
-- [Add count to DjangoFilterConnectionField](Adding-counts-to-DjangoFilterConnectionField)
-- [Extend DjangoFilterConnectionField](Adding-counts-to-DjangoFilterConnectionField)
+- DjangoFilterConnectionField questions
+- - [Add count to DjangoFilterConnectionField](Adding-counts-to-DjangoFilterConnectionField)
+- - [Extend DjangoFilterConnectionField](Adding-counts-to-DjangoFilterConnectionField)

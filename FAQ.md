@@ -2,11 +2,11 @@ This is a beginning of an FAQ. Please help grow this resource by adding basic, c
 
 ### Basic Graphene answers and recipes.
  * [Non-Django-specific Graphene FAQ](https://github.com/graphql-python/graphene/wiki/FAQ)
- - - [Aliasing-(rename-query-elements)](https://github.com/graphql-python/graphene/wiki/Aliasing-(rename-query-elements))
- - - [Basic pagination - Relay](https://github.com/graphql-python/graphene/wiki/Relay-Pagination-example)
+   - [Aliasing-(rename-query-elements)](https://github.com/graphql-python/graphene/wiki/Aliasing-(rename-query-elements))
+   - [Basic pagination - Relay](https://github.com/graphql-python/graphene/wiki/Relay-Pagination-example)
 
 
 ### Graphene Django-specific answers and recipes.
 - DjangoFilterConnectionField questions
-- - [Add count to DjangoFilterConnectionField](Adding-counts-to-DjangoFilterConnectionField)
-- - [Extend DjangoFilterConnectionField](Adding-counts-to-DjangoFilterConnectionField)
+  - [Add count to DjangoFilterConnectionField](Adding-counts-to-DjangoFilterConnectionField)
+  - [Extend DjangoFilterConnectionField](Adding-counts-to-DjangoFilterConnectionField)

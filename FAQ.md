@@ -10,3 +10,4 @@ This is a beginning of an FAQ. Please help grow this resource by adding basic, c
 - DjangoFilterConnectionField questions
   - [Add count to DjangoFilterConnectionField](Adding-counts-to-DjangoFilterConnectionField)
   - [Extend DjangoFilterConnectionField](Adding-counts-to-DjangoFilterConnectionField)
+- [CORS/CSRF ](CORS-CSRF)

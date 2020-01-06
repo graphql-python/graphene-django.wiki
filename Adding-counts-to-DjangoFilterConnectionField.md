@@ -40,7 +40,7 @@ class Query(ObjectType):
 ```
 
 This allows, on this example `schema`, querying:
-```
+```graphql
 {
   places(first: 2, name_Icontains: "Dallas", after: "YXJyYXljb25uZWN0aW9uOjE1") {
     totalCount
